@@ -1,7 +1,7 @@
 # FRED API Configuration
 # Get your free API key at: https://fred.stlouisfed.org/docs/api/api_key.html
 
-FRED_API_KEY = "YOUR_API_KEY_HERE"  # Replace with your actual key
+FRED_API_KEY = "35ce71d413d818e6a115ec2a4e53241f"  # Replace with your actual key
 
 # Series definitions
 # Each series: (id, name, units, frequency, category)
